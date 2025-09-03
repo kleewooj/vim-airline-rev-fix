@@ -74,7 +74,7 @@ function! airline#extensions#tabline#buffers#get()
 
   let b.tab_bufs = tabpagebuflist(tabpagenr())
 
-  let b.overflow_group = 'airline_tabhid'
+  let b.overflow_group = 'airline_tab'
   let b.buffers = airline#extensions#tabline#buflist#list()
   if get(g:, 'airline#extensions#tabline#current_first', 0)
     if index(b.buffers, cur) > -1
